@@ -1,5 +1,3 @@
-# players
-
 the player is more or less split in two: the controller and the pawn.
 
 ## controller

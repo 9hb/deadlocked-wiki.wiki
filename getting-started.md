@@ -1,5 +1,3 @@
-# getting started
-
 there are a few steps needed to start hacking cs2 on linux.
 
 ## reading memory
